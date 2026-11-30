@@ -1,11 +1,11 @@
 #include "pg/pglib.h"
 
 // Constantes relativas ao tabuleiro
-#define BOARD_WIDTH  1400
-#define BOARD_HEIGHT 1200
+#define BOARD_WIDTH  800
+#define BOARD_HEIGHT 600
 
-#define N_ROWS 80
-#define N_COLS 60
+#define N_ROWS 12
+#define N_COLS 6
 
 // Constantes relatativas às células
 #define CELL_WIDTH  (BOARD_WIDTH/N_COLS)
@@ -26,7 +26,6 @@ typedef struct {
 
 
 typedef CELL BOARD[N_ROWS][N_COLS];
-BOARD board;  // Matriz que suporta dos dados do tabuleiro
 
 void draw_cell(CELL cell);
 void inic_board(BOARD board);

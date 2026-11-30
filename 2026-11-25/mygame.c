@@ -1,6 +1,9 @@
 #include "pg/pglib.h"
 #include "mygame.h"
 
+BOARD board;  // Matriz que suporta dos dados do tabuleiro
+
+
 // Desenha uma célula específica no ecrã de acordo com o seu status
 void draw_cell(CELL cell){
 	RGB color = c_white;
